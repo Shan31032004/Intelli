@@ -1,0 +1,18 @@
+Frontend/intelliprep/node_modules
+Frontend/intelliprep/dist/
+Frontend/intelliprep/build/
+
+#Environment File
+Frontend/intelliprep/.env
+Frontend/intelliprep/npm-debug.log*
+Frontend/intelliprep/yarn-debug.log*
+Frontend/intelliprep/yarn-error.log*
+
+Backend/demo/.mvn
+Backend/demo/.idea
+Backend/demo/*.jar
+Backend/demo/*.war
+.vscode/
+.idea/
+*.iml
+
